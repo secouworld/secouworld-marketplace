@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code review
 
-292 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+291 applications dans cette catégorie (données du 2026-12-21). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -82,7 +82,6 @@
 | Cosign PR Risk Review | Cosign.AI | Catch launch risk in pull requests before it reaches customers | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/cosign-pr-risk-review) |
 | Coveralls | LEMUR Heavy Industries | Ensure that new code is fully covered, and see coverage trends emerge. Works with any CI service | Gratuit + payant (dès 10 $/mois) | Code quality, Code review | [Ouvrir](https://github.com/marketplace/coveralls) |
 | CR.GPT | 小安 | Code review robot powered by ChatGPT | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/cr-gpt) |
-| Crocotaste | Crocotaste | AI design reviews on your pull requests | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/crocotaste) |
 | CRUZ Code | Nico | Code performance reviews by AI | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/cruz-code) |
 | cubic · AI code reviews for complex codebases | cubic.dev | AI code reviews for complex codebases | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/cubic-ai-code-reviews) |
 | Cyclopt Source Code Analyzer | Cyclopt | Your everyday quality assistant that performs automated code reviews on each commit | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/maintainability-pal) |

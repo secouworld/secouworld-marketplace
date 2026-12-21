@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Reporting
 
-82 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+81 applications dans cette catégorie (données du 2026-12-21). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -55,7 +55,6 @@
 | Nifty | Nifty | Connect engineering work with the rest of your team | Gratuit | Project management, Reporting | [Ouvrir](https://github.com/marketplace/nifty-pm) |
 | NotiFunction | alice-engi | Hosted Notification Microservices: create custom Slack notifications with buttons in minutes | Gratuit | Utilities, Reporting | [Ouvrir](https://github.com/marketplace/notifunction-hosted-notification-microservices) |
 | OkayHQ | Okay Software Inc. | Analytics for dev tools | Gratuit | Reporting, Monitoring | [Ouvrir](https://github.com/marketplace/okayhq) |
-| Portable Reputation (Test) | Vitaly Rudenko | Portable Reputation (Test) | Gratuit | Reporting | [Ouvrir](https://github.com/marketplace/portable-reputation-test) |
 | prevent-public-repos-2025 | M. Miwa | Let's prevent organization public repos even in 2025 with a free plan | Gratuit | Security, Reporting | [Ouvrir](https://github.com/marketplace/prevent-public-repos-2025) |
 | Public Repository Alerts | GitGlow | Get alert notifications when one of your organisation repositories becomes public | Gratuit | Security, Reporting | [Ouvrir](https://github.com/marketplace/public-repository-alerts) |
 | Qase TestOps | Qase TMS | Qase.io is cloud test case management platform built for QA and Dev teams | Gratuit | Testing, Reporting | [Ouvrir](https://github.com/marketplace/qase-testops) |

@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — AI Assisted
 
-354 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+353 applications dans cette catégorie (données du 2026-12-21). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -91,7 +91,6 @@
 | Copilot Metrics Viewer | Piotr Karpala | Display Copilot usage metrics | Gratuit | AI Assisted, Reporting | [Ouvrir](https://github.com/marketplace/copilot-metrics-viewer) |
 | Cosign PR Risk Review | Cosign.AI | Catch launch risk in pull requests before it reaches customers | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/cosign-pr-risk-review) |
 | Cottage Freelancing | Hunter Hodnett | Gig economy for React/Typescript engineers | Gratuit | Support, AI Assisted | [Ouvrir](https://github.com/marketplace/cottage-freelancing) |
-| Crocotaste | Crocotaste | AI design reviews on your pull requests | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/crocotaste) |
 | CrowChat.me | AIxLab.tech | Connect your custom AI Agent with GitHub to brainstorm ideas, create issues and manage repos from any device | Gratuit | AI Assisted, Chat | [Ouvrir](https://github.com/marketplace/crowchat-me) |
 | CRUZ Code | Nico | Code performance reviews by AI | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/cruz-code) |
 | cto.new | Engine Labs | Completely free AI code agent. Use the best frontier models from Anthropic, OpenAI & more with no credit card or API keys | Gratuit | AI Assisted | [Ouvrir](https://github.com/marketplace/engine-labs) |

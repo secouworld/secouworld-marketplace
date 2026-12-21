@@ -1,6 +1,6 @@
 {
- "total_announced": 1408,
- "collected": 1408,
+ "total_announced": 1407,
+ "collected": 1406,
  "missing_from_global": [],
  "categories": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "category": "ai-assisted",
-   "annonce": 354,
-   "listees": 352,
-   "connues": 354,
+   "annonce": 353,
+   "listees": 349,
+   "connues": 353,
    "manquantes": []
   },
   {
@@ -41,15 +41,15 @@
   {
    "category": "code-quality",
    "annonce": 187,
-   "listees": 186,
+   "listees": 187,
    "connues": 187,
    "manquantes": []
   },
   {
    "category": "code-review",
-   "annonce": 292,
-   "listees": 291,
-   "connues": 292,
+   "annonce": 291,
+   "listees": 289,
+   "connues": 291,
    "manquantes": []
   },
   {
@@ -76,7 +76,7 @@
   {
    "category": "continuous-integration",
    "annonce": 192,
-   "listees": 192,
+   "listees": 191,
    "connues": 184,
    "manquantes": []
   },
@@ -160,7 +160,7 @@
   {
    "category": "project-management",
    "annonce": 233,
-   "listees": 226,
+   "listees": 232,
    "connues": 219,
    "manquantes": []
   },
@@ -174,14 +174,14 @@
   {
    "category": "reporting",
    "annonce": 82,
-   "listees": 82,
-   "connues": 82,
+   "listees": 81,
+   "connues": 81,
    "manquantes": []
   },
   {
    "category": "security",
    "annonce": 187,
-   "listees": 187,
+   "listees": 185,
    "connues": 179,
    "manquantes": []
   },
@@ -215,8 +215,8 @@
   },
   {
    "category": "utilities",
-   "annonce": 565,
-   "listees": 555,
+   "annonce": 564,
+   "listees": 553,
    "connues": 216,
    "manquantes": []
   }

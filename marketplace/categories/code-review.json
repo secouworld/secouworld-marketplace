@@ -58,7 +58,7 @@
     "isPaid": false
    }
   ],
-  "installations": 50,
+  "installations": 51,
   "url": "https://github.com/marketplace/aislop-ai-code-quality-gate"
  },
  {
@@ -256,7 +256,7 @@
     "isPaid": false
    }
   ],
-  "installations": 47,
+  "installations": 48,
   "url": "https://github.com/marketplace/aspect-workflows-bot"
  },
  {
@@ -322,7 +322,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1465,
+  "installations": 1466,
   "url": "https://github.com/marketplace/axolo-for-slack"
  },
  {
@@ -388,7 +388,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1565,
+  "installations": 1575,
   "url": "https://github.com/marketplace/baz-review"
  },
  {
@@ -487,7 +487,7 @@
     "isPaid": false
    }
   ],
-  "installations": 10366,
+  "installations": 10365,
   "url": "https://github.com/marketplace/bito-s-ai-code-review-agent"
  },
  {
@@ -586,7 +586,7 @@
     "isPaid": false
    }
   ],
-  "installations": 6,
+  "installations": 5,
   "url": "https://github.com/marketplace/brandlint"
  },
  {
@@ -817,7 +817,7 @@
     "isPaid": false
    }
   ],
-  "installations": 468,
+  "installations": 467,
   "url": "https://github.com/marketplace/code-review-ai"
  },
  {
@@ -1023,7 +1023,7 @@
     "isPaid": false
    }
   ],
-  "installations": 71,
+  "installations": 73,
   "url": "https://github.com/marketplace/codemouseai"
  },
  {
@@ -1266,7 +1266,7 @@
     "isPaid": false
    }
   ],
-  "installations": 407,
+  "installations": 406,
   "url": "https://github.com/marketplace/commit-graph-by-mergebase"
  },
  {
@@ -1400,41 +1400,8 @@
     "isPaid": false
    }
   ],
-  "installations": 2574,
+  "installations": 2575,
   "url": "https://github.com/marketplace/cr-gpt"
- },
- {
-  "name": "Crocotaste",
-  "slug": "crocotaste",
-  "publisher": "Crocotaste",
-  "publisher_login": "crocotaste",
-  "verified_publisher": false,
-  "categories": [
-   {
-    "name": "Code review",
-    "slug": "code-review"
-   },
-   {
-    "name": "AI Assisted",
-    "slug": "ai-assisted"
-   }
-  ],
-  "primary_category": {
-   "name": "Code review",
-   "slug": "code-review"
-  },
-  "description": "AI design reviews on your pull requests",
-  "pricing": "Gratuit",
-  "plans": [
-   {
-    "name": "Free. Install it and your first 3 reviews are free, no card needed. More reviews whenever your team needs them and never a charge for going over.",
-    "price": "$0",
-    "monthlyPriceInCents": 0,
-    "isPaid": false
-   }
-  ],
-  "installations": 4,
-  "url": "https://github.com/marketplace/crocotaste"
  },
  {
   "name": "cubic · AI code reviews for complex codebases",
@@ -1472,7 +1439,7 @@
     "isPaid": false
    }
   ],
-  "installations": 12407,
+  "installations": 12437,
   "url": "https://github.com/marketplace/cubic-ai-code-reviews"
  },
  {
@@ -1505,7 +1472,7 @@
     "isPaid": false
    }
   ],
-  "installations": 12025,
+  "installations": 12035,
   "url": "https://github.com/marketplace/datadog"
  },
  {
@@ -1550,7 +1517,7 @@
     "isPaid": true
    }
   ],
-  "installations": 1945,
+  "installations": 1942,
   "url": "https://github.com/marketplace/datree"
  },
  {
@@ -2010,7 +1977,7 @@
     "isPaid": true
    }
   ],
-  "installations": 2096,
+  "installations": 2100,
   "url": "https://github.com/marketplace/gitclear"
  },
  {
@@ -2142,7 +2109,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1550,
+  "installations": 1549,
   "url": "https://github.com/marketplace/gitstream-by-linearb"
  },
  {
@@ -2171,7 +2138,7 @@
     "isPaid": false
    }
   ],
-  "installations": 62571,
+  "installations": 62573,
   "url": "https://github.com/marketplace/graphite-dev"
  },
  {
@@ -2608,7 +2575,7 @@
     "isPaid": false
    }
   ],
-  "installations": 321781,
+  "installations": 323852,
   "url": "https://github.com/marketplace/linear-code"
  },
  {
@@ -2641,7 +2608,7 @@
     "isPaid": false
    }
   ],
-  "installations": 578,
+  "installations": 576,
   "url": "https://github.com/marketplace/llamapreview"
  },
  {
@@ -2831,7 +2798,7 @@
     "isPaid": false
    }
   ],
-  "installations": 138,
+  "installations": 145,
   "url": "https://github.com/marketplace/mergestorm-vortex"
  },
  {
@@ -2930,7 +2897,7 @@
     "isPaid": false
    }
   ],
-  "installations": 54,
+  "installations": 55,
   "url": "https://github.com/marketplace/ninchiapp"
  },
  {
@@ -2959,7 +2926,7 @@
     "isPaid": false
    }
   ],
-  "installations": 730,
+  "installations": 729,
   "url": "https://github.com/marketplace/gitnotebooks"
  },
  {
@@ -2992,7 +2959,7 @@
     "isPaid": false
    }
   ],
-  "installations": 305,
+  "installations": 322,
   "url": "https://github.com/marketplace/octopus-code-review"
  },
  {
@@ -3149,7 +3116,7 @@
     "isPaid": false
    }
   ],
-  "installations": 14,
+  "installations": 13,
   "url": "https://github.com/marketplace/penqwin"
  },
  {
@@ -3869,7 +3836,7 @@
     "isPaid": false
    }
   ],
-  "installations": 2757,
+  "installations": 2760,
   "url": "https://github.com/marketplace/pullrequest"
  },
  {
@@ -3968,7 +3935,7 @@
     "isPaid": false
    }
   ],
-  "installations": 191,
+  "installations": 194,
   "url": "https://github.com/marketplace/rams-design-review"
  },
  {
@@ -4166,7 +4133,7 @@
     "isPaid": true
    }
   ],
-  "installations": 11746,
+  "installations": 11743,
   "url": "https://github.com/marketplace/review-notebook-app"
  },
  {
@@ -4199,7 +4166,7 @@
     "isPaid": false
    }
   ],
-  "installations": 344,
+  "installations": 345,
   "url": "https://github.com/marketplace/revuers"
  },
  {
@@ -4364,7 +4331,7 @@
     "isPaid": false
    }
   ],
-  "installations": 632,
+  "installations": 634,
   "url": "https://github.com/marketplace/semanticdiff-com"
  },
  {
@@ -4496,7 +4463,7 @@
     "isPaid": true
    }
   ],
-  "installations": 260,
+  "installations": 259,
   "url": "https://github.com/marketplace/softagram"
  },
  {
@@ -4529,7 +4496,7 @@
     "isPaid": false
    }
   ],
-  "installations": 638,
+  "installations": 640,
   "url": "https://github.com/marketplace/sonarqube-agent"
  },
  {
@@ -4574,7 +4541,7 @@
     "isPaid": true
    }
   ],
-  "installations": 75101,
+  "installations": 75152,
   "url": "https://github.com/marketplace/sourcery-ai"
  },
  {
@@ -4972,7 +4939,7 @@
     "isPaid": true
    }
   ],
-  "installations": 562,
+  "installations": 563,
   "url": "https://github.com/marketplace/testdriverai"
  },
  {
@@ -5352,7 +5319,7 @@
     "isPaid": true
    }
   ],
-  "installations": 9593,
+  "installations": 9594,
   "url": "https://github.com/marketplace/wip"
  }
 ]

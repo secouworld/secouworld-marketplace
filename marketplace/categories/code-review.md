@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code review
 
-160 applications dont Code review est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+159 applications dont Code review est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@
 | CommitCheck | Commit Check | CommitCheck ensures your commit messages are consistent and contain all required information | Gratuit + payant (dès 25 $/mois) | [Page officielle](https://github.com/marketplace/commitcheck) |
 | Contour Documentation | Contour | Contour makes it easy for developers to write documentation that always stays up to date | Gratuit | [Page officielle](https://github.com/marketplace/contour-documentation) |
 | CR.GPT | 小安 | Code review robot powered by ChatGPT | Gratuit | [Page officielle](https://github.com/marketplace/cr-gpt) |
-| Crocotaste | Crocotaste | AI design reviews on your pull requests | Gratuit | [Page officielle](https://github.com/marketplace/crocotaste) |
 | cubic · AI code reviews for complex codebases | cubic.dev | AI code reviews for complex codebases | Gratuit | [Page officielle](https://github.com/marketplace/cubic-ai-code-reviews) |
 | Datadog | Datadog, Inc. | Connect your GitHub Account to Datadog to enable source code-related features and collect advanced telemetry | Gratuit | [Page officielle](https://github.com/marketplace/datadog) |
 | Datree | datree.io | YAML configs and K8s manifests validation tool | Gratuit + payant (dès 30 $/mois) | [Page officielle](https://github.com/marketplace/datree) |

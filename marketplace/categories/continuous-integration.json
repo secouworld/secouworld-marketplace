@@ -41,7 +41,7 @@
     "isPaid": true
    }
   ],
-  "installations": 5461,
+  "installations": 5462,
   "url": "https://github.com/marketplace/accesslint"
  },
  {
@@ -74,7 +74,7 @@
     "isPaid": false
    }
   ],
-  "installations": 5647,
+  "installations": 5652,
   "url": "https://github.com/marketplace/appcircle-mobile-ci-cd"
  },
  {
@@ -119,7 +119,7 @@
     "isPaid": true
    }
   ],
-  "installations": 6154,
+  "installations": 6186,
   "url": "https://github.com/marketplace/appveyor"
  },
  {
@@ -170,7 +170,7 @@
     "isPaid": true
    }
   ],
-  "installations": 2663,
+  "installations": 2667,
   "url": "https://github.com/marketplace/argos-ci"
  },
  {
@@ -203,7 +203,7 @@
     "isPaid": false
    }
   ],
-  "installations": 4656,
+  "installations": 4718,
   "url": "https://github.com/marketplace/mergequeue"
  },
  {
@@ -269,7 +269,7 @@
     "isPaid": false
    }
   ],
-  "installations": 299403,
+  "installations": 299580,
   "url": "https://github.com/marketplace/aws-connector-for-github"
  },
  {
@@ -302,7 +302,7 @@
     "isPaid": false
    }
   ],
-  "installations": 198,
+  "installations": 199,
   "url": "https://github.com/marketplace/aws-connector-for-govcloud"
  },
  {
@@ -397,7 +397,7 @@
     "isPaid": false
    }
   ],
-  "installations": 388807,
+  "installations": 388854,
   "url": "https://github.com/marketplace/azure-pipelines"
  },
  {
@@ -426,7 +426,7 @@
     "isPaid": false
    }
   ],
-  "installations": 137611,
+  "installations": 137711,
   "url": "https://github.com/marketplace/azure-pipelines-oauth"
  },
  {
@@ -649,7 +649,7 @@
     "isPaid": false
    }
   ],
-  "installations": 2804,
+  "installations": 2801,
   "url": "https://github.com/marketplace/buildjet"
  },
  {
@@ -828,7 +828,7 @@
     "isPaid": false
    }
   ],
-  "installations": 320,
+  "installations": 328,
   "url": "https://github.com/marketplace/celesto-ci"
  },
  {
@@ -896,7 +896,7 @@
     "isPaid": true
    }
   ],
-  "installations": 937,
+  "installations": 938,
   "url": "https://github.com/marketplace/check-run-reporter"
  },
  {
@@ -968,7 +968,7 @@
     "isPaid": false
    }
   ],
-  "installations": 429274,
+  "installations": 429519,
   "url": "https://github.com/marketplace/circleci"
  },
  {
@@ -1153,7 +1153,7 @@
     "isPaid": false
    }
   ],
-  "installations": 2684,
+  "installations": 2706,
   "url": "https://github.com/marketplace/codspeed-continuous-performance-analysis"
  },
  {
@@ -1244,7 +1244,7 @@
     "isPaid": false
    }
   ],
-  "installations": 802,
+  "installations": 801,
   "url": "https://github.com/marketplace/komment-docs"
  },
  {
@@ -1436,7 +1436,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1751,
+  "installations": 1752,
   "url": "https://github.com/marketplace/bullet-train-feature-flags"
  },
  {
@@ -1615,7 +1615,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1980,
+  "installations": 1978,
   "url": "https://github.com/marketplace/gradientci"
  },
  {
@@ -1747,7 +1747,7 @@
     "isPaid": false
    }
   ],
-  "installations": 6103,
+  "installations": 6104,
   "url": "https://github.com/marketplace/infracost"
  },
  {
@@ -2089,7 +2089,7 @@
     "isPaid": false
    }
   ],
-  "installations": 24539,
+  "installations": 24530,
   "url": "https://github.com/marketplace/official-nx-cloud-app"
  },
  {
@@ -2122,7 +2122,7 @@
     "isPaid": false
    }
   ],
-  "installations": 578,
+  "installations": 581,
   "url": "https://github.com/marketplace/packit-as-a-service"
  },
  {
@@ -2359,7 +2359,7 @@
     "isPaid": false
    }
   ],
-  "installations": 3426,
+  "installations": 3424,
   "url": "https://github.com/marketplace/restack-ci-cd"
  },
  {
@@ -2520,7 +2520,7 @@
     "isPaid": false
    }
   ],
-  "installations": 2733,
+  "installations": 2728,
   "url": "https://github.com/marketplace/scalr-io"
  },
  {
@@ -2648,7 +2648,7 @@
     "isPaid": false
    }
   ],
-  "installations": 3581,
+  "installations": 3580,
   "url": "https://github.com/marketplace/semantic-pull-requests"
  },
  {
@@ -2846,7 +2846,7 @@
     "isPaid": false
    }
   ],
-  "installations": 6710,
+  "installations": 6709,
   "url": "https://github.com/marketplace/spacelift-io"
  },
  {
@@ -2986,7 +2986,7 @@
     "isPaid": true
    }
   ],
-  "installations": 386711,
+  "installations": 386653,
   "url": "https://github.com/marketplace/travis-ci"
  },
  {

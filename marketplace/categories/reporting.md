@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Reporting
 
-36 applications dont Reporting est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+35 applications dont Reporting est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -29,7 +29,6 @@
 | Links for Confluence | Move Work Forward | Brings information from Github to Confluence from Atlassian | Gratuit | [Page officielle](https://github.com/marketplace/links-for-confluence) |
 | MultitudesCo | Multitudes | Analytics and coaching to create happier, higher-performing teams | Gratuit | [Page officielle](https://github.com/marketplace/multitudesco) |
 | OkayHQ | Okay Software Inc. | Analytics for dev tools | Gratuit | [Page officielle](https://github.com/marketplace/okayhq) |
-| Portable Reputation (Test) | Vitaly Rudenko | Portable Reputation (Test) | Gratuit | [Page officielle](https://github.com/marketplace/portable-reputation-test) |
 | Sliteteam | Slite | Seamlessly syncing GitHub and Slite. Unfurl, and synchronize GitHub issues and PR within your AI-powered Slite knowledge base | Gratuit | [Page officielle](https://github.com/marketplace/sliteteam) |
 | Snitch-Bot | Debjeet Das | A GitHub App built with Probot that A Probot app and whatsapp-web.js which will send update about your repo in whatsapp | Gratuit | [Page officielle](https://github.com/marketplace/snitch-bot) |
 | SourceTraq | Shridhar TL | SourceTraq provides detailed commit and PR analytics to help teams boost collaboration and optimize development workflows | Gratuit | [Page officielle](https://github.com/marketplace/sourcetraq) |

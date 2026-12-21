@@ -58,7 +58,7 @@
     "isPaid": false
    }
   ],
-  "installations": 43,
+  "installations": 44,
   "url": "https://github.com/marketplace/airbyte-io"
  },
  {
@@ -175,7 +175,7 @@
     "isPaid": true
    }
   ],
-  "installations": 1935,
+  "installations": 1933,
   "url": "https://github.com/marketplace/software-for-github"
  },
  {
@@ -825,35 +825,6 @@
   "url": "https://github.com/marketplace/okayhq"
  },
  {
-  "name": "Portable Reputation (Test)",
-  "slug": "portable-reputation-test",
-  "publisher": "Vitaly Rudenko",
-  "publisher_login": "vitalyrudenko-affinidi",
-  "verified_publisher": false,
-  "categories": [
-   {
-    "name": "Reporting",
-    "slug": "reporting"
-   }
-  ],
-  "primary_category": {
-   "name": "Reporting",
-   "slug": "reporting"
-  },
-  "description": "Portable Reputation (Test)",
-  "pricing": "Gratuit",
-  "plans": [
-   {
-    "name": "Free. Free",
-    "price": "$0",
-    "monthlyPriceInCents": 0,
-    "isPaid": false
-   }
-  ],
-  "installations": 0,
-  "url": "https://github.com/marketplace/portable-reputation-test"
- },
- {
   "name": "Sliteteam",
   "slug": "sliteteam",
   "publisher": "Slite",
@@ -1040,7 +1011,7 @@
     "isPaid": false
    }
   ],
-  "installations": 1898,
+  "installations": 1893,
   "url": "https://github.com/marketplace/swarmia"
  },
  {

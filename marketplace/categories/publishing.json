@@ -95,7 +95,7 @@
     "isPaid": false
    }
   ],
-  "installations": 33,
+  "installations": 34,
   "url": "https://github.com/marketplace/clevera-ai-video-documentation"
  },
  {
@@ -190,7 +190,7 @@
     "isPaid": false
    }
   ],
-  "installations": 89046,
+  "installations": 89075,
   "url": "https://github.com/marketplace/gitbook-com"
  },
  {
@@ -336,7 +336,7 @@
     "isPaid": true
    }
   ],
-  "installations": 4676,
+  "installations": 4688,
   "url": "https://github.com/marketplace/pageclip"
  },
  {
@@ -369,7 +369,7 @@
     "isPaid": false
    }
   ],
-  "installations": 38076,
+  "installations": 38712,
   "url": "https://github.com/marketplace/pages-cms"
  },
  {
@@ -559,7 +559,7 @@
     "isPaid": false
    }
   ],
-  "installations": 29,
+  "installations": 31,
   "url": "https://github.com/marketplace/specgit-edit-github-docs-directly-in-your-browser-with-real-time-collaboration-rooms-and-obsidian-support"
  },
  {
@@ -761,7 +761,7 @@
     "isPaid": false
    }
   ],
-  "installations": 27216,
+  "installations": 27214,
   "url": "https://github.com/marketplace/utterances"
  }
 ]

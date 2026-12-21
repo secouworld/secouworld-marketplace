@@ -35,7 +35,7 @@
     "isPaid": true
    }
   ],
-  "installations": 531,
+  "installations": 533,
   "url": "https://github.com/marketplace/abaplint"
  },
  {
@@ -286,7 +286,7 @@
     "isPaid": true
    }
   ],
-  "installations": 1774,
+  "installations": 1777,
   "url": "https://github.com/marketplace/autofix-ci"
  },
  {
@@ -636,7 +636,7 @@
     "isPaid": true
    }
   ],
-  "installations": 79835,
+  "installations": 79833,
   "url": "https://github.com/marketplace/codacy"
  },
  {
@@ -675,7 +675,7 @@
     "isPaid": true
    }
   ],
-  "installations": 430,
+  "installations": 429,
   "url": "https://github.com/marketplace/codeac-io"
  },
  {
@@ -708,7 +708,7 @@
     "isPaid": false
    }
   ],
-  "installations": 9016,
+  "installations": 9045,
   "url": "https://github.com/marketplace/codeant-ai"
  },
  {
@@ -747,7 +747,7 @@
     "isPaid": true
    }
   ],
-  "installations": 123300,
+  "installations": 123299,
   "url": "https://github.com/marketplace/codecov"
  },
  {
@@ -843,7 +843,7 @@
     "isPaid": true
    }
   ],
-  "installations": 8986,
+  "installations": 8991,
   "url": "https://github.com/marketplace/codefactor"
  },
  {
@@ -1008,7 +1008,7 @@
     "isPaid": false
    }
   ],
-  "installations": 15074,
+  "installations": 15104,
   "url": "https://github.com/marketplace/codescene"
  },
  {
@@ -1070,7 +1070,7 @@
     "isPaid": false
    }
   ],
-  "installations": 396,
+  "installations": 399,
   "url": "https://github.com/marketplace/simpleclosure-codebase-analyzer"
  },
  {
@@ -1162,7 +1162,7 @@
     "isPaid": true
    }
   ],
-  "installations": 5133,
+  "installations": 5134,
   "url": "https://github.com/marketplace/coveralls"
  },
  {
@@ -1335,7 +1335,7 @@
     "isPaid": true
    }
   ],
-  "installations": 3810,
+  "installations": 3809,
   "url": "https://github.com/marketplace/deepscan"
  },
  {
@@ -1374,7 +1374,7 @@
     "isPaid": true
    }
   ],
-  "installations": 52465,
+  "installations": 52452,
   "url": "https://github.com/marketplace/deepsource-io"
  },
  {
@@ -1716,7 +1716,7 @@
     "isPaid": true
    }
   ],
-  "installations": 53564,
+  "installations": 53569,
   "url": "https://github.com/marketplace/imgbot"
  },
  {
@@ -2145,7 +2145,7 @@
     "isPaid": false
    }
   ],
-  "installations": 35,
+  "installations": 36,
   "url": "https://github.com/marketplace/pyscn-bot"
  },
  {
@@ -2229,7 +2229,7 @@
     "isPaid": true
    }
   ],
-  "installations": 5554,
+  "installations": 5553,
   "url": "https://github.com/marketplace/pre-commit-ci"
  },
  {
@@ -2264,7 +2264,7 @@
     "isPaid": true
    }
   ],
-  "installations": 1565,
+  "installations": 1568,
   "url": "https://github.com/marketplace/pull-request-size"
  },
  {
@@ -2342,7 +2342,7 @@
     "isPaid": true
    }
   ],
-  "installations": 8491,
+  "installations": 8288,
   "url": "https://github.com/marketplace/code-climate"
  },
  {
@@ -2437,7 +2437,7 @@
     "isPaid": false
    }
   ],
-  "installations": 169,
+  "installations": 171,
   "url": "https://github.com/marketplace/repowise-bot"
  },
  {
@@ -2594,7 +2594,7 @@
     "isPaid": false
    }
   ],
-  "installations": 18,
+  "installations": 17,
   "url": "https://github.com/marketplace/seoguard"
  },
  {
@@ -2693,7 +2693,7 @@
     "isPaid": false
    }
   ],
-  "installations": 390086,
+  "installations": 390669,
   "url": "https://github.com/marketplace/sonarcloud"
  },
  {
